@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "2610"
+   LastUpgradeVersion = "2720"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -35,6 +35,16 @@
                BlueprintIdentifier = "AC9DA52F2412CECC00F034EE"
                BuildableName = "UtilsTests.xctest"
                BlueprintName = "UtilsTests"
+               ReferencedContainer = "container:Utils.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "AC3D4BC830D9A9D700E0C52C"
+               BuildableName = "TestFramesTests.xctest"
                ReferencedContainer = "container:Utils.xcodeproj">
             </BuildableReference>
          </TestableReference>

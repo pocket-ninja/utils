@@ -3,7 +3,7 @@
 //
 
 import XCTest
-import Vector
+import PocketVector
 
 class ShapeTests: XCTestCase {
     func testColorStyleCodable() throws {

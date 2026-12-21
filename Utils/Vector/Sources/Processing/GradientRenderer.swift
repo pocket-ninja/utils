@@ -3,7 +3,7 @@
 //
 
 import UIKit
-import UtilsCore
+import PocketUtils
 
 public class GradientRenderer {
     public static func render(_ gradient: Gradient, in ctx: CGContext) {

@@ -3,8 +3,8 @@
 //
 
 import UIKit
-import UtilsCore
-import Vector
+import PocketUtils
+import PocketVector
 
 extension Shape {
     static func stub(path: CGPath = .arrowStub, style: ShapeStyle = .stub()) -> Shape {

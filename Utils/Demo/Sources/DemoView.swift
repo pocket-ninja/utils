@@ -4,7 +4,7 @@
 
 import SwiftUI
 import PocketSharing
-import UtilsCore
+import PocketUtils
 
 struct DemoView: View {
     var body: some View {

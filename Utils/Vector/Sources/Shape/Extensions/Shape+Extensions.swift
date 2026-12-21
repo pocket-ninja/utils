@@ -3,7 +3,7 @@
 //
 
 import UIKit
-import UtilsCore
+import PocketUtils
 
 public extension Shape {
     var bounds: CGRect {

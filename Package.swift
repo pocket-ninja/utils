@@ -1,4 +1,4 @@
-// swift-tools-version:5.9
+// swift-tools-version:6.0
 
 import PackageDescription
 
@@ -11,14 +11,14 @@ let package = Package(
     ],
     products: [
         .library(
-            name: "UtilsCore",
+            name: "PocketUtils",
             type: .static,
-            targets: ["UtilsCore"]
+            targets: ["PocketUtils"]
         ),
         .library(
-            name: "UtilsCoreDynamic",
+            name: "PocketUtilsDynamic",
             type: .dynamic,
-            targets: ["UtilsCore"]
+            targets: ["PocketUtils"]
         ),
         .library(
             name: "PocketSharing",
@@ -26,9 +26,9 @@ let package = Package(
             targets: ["PocketSharing"]
         ),
         .library(
-            name: "Vector",
+            name: "PocketVector",
             type: .static,
-            targets: ["Vector"]
+            targets: ["PocketVector"]
         )
     ],
     dependencies: [
@@ -37,11 +37,11 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "UtilsCore",
+            name: "PocketUtils",
             dependencies: [
                 .product(name: "Algorithms", package: "swift-algorithms"),
             ],
-            path: "Utils/UtilsCore/Sources"
+            path: "Utils/Core/Sources"
         ),
         .target(
             name: "PocketSharing",
@@ -49,21 +49,21 @@ let package = Package(
             path: "Utils/Sharing/Sources"
         ),
         .target(
-            name: "Vector",
-            dependencies: ["UtilsCore"],
+            name: "PocketVector",
+            dependencies: ["PocketUtils"],
             path: "Utils/Vector/Sources"
         ),
         .testTarget(
             name: "UtilsTests",
             dependencies: [
-                "UtilsCore",
-                "Vector",
+                "PocketUtils",
+                "PocketVector",
                 .product(name: "SnapshotTesting", package: "swift-snapshot-testing"),
             ],
             path: "UtilsTests/Sources"
         ),
     ],
-    swiftLanguageVersions: [
+    swiftLanguageModes: [
         .v5
     ]
 )

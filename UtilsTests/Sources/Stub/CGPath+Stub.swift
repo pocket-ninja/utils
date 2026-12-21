@@ -3,7 +3,7 @@
 //
 
 import UIKit
-import UtilsCore
+import PocketUtils
 
 extension CGPath {
     static var ellipseStub: CGPath {

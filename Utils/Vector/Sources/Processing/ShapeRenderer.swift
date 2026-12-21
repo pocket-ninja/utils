@@ -3,7 +3,7 @@
 //
 
 import UIKit
-import UtilsCore
+import PocketUtils
 
 public class ShapeRenderer {
     public struct Format {

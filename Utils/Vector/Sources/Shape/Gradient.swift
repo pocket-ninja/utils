@@ -2,7 +2,7 @@
 //  Copyright © 2020 sroik. All rights reserved.
 //
 
-import UtilsCore
+import PocketUtils
 import CoreGraphics
 
 public enum GradientType: Hashable {

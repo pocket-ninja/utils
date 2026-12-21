@@ -5,7 +5,7 @@
 import Testing
 import UIKit
 import SnapshotTesting
-import Vector
+import PocketVector
 
 @MainActor
 @Suite(.snapshots(record: .missing, diffTool: .ksdiff))

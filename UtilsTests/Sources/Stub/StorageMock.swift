@@ -2,7 +2,7 @@
 //  Copyright © 2020 sroik. All rights reserved.
 //
 
-import UtilsCore
+import PocketUtils
 
 final class StorageMock: Storage {
     var values: [String:Any] = [:]

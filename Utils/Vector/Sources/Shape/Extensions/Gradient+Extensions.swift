@@ -3,7 +3,7 @@
 //
 
 import UIKit
-import UtilsCore
+import PocketUtils
 
 public extension Gradient {
     func scaled(by scale: CGFloat) -> Gradient {
