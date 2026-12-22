@@ -15,11 +15,11 @@ public func assertWrapper(_ condition: @autoclosure () -> Bool,
 
     trace("assertion failed:" + domain(), file: String(describing: file), line: Int(line))
 
-    if Environment.isDebug && !Environment.isTests {
+    if Build.isDebug && !Runtime.isTests {
         assertionFailure(domain(), file: file, line: line)
     }
 
-    if !Environment.isDebug {
+    if !Build.isDebug {
         let domain = "[Assertion]: \(domain().capitalized)"
         let parameters = ["message": message() ?? domain, "file": String(describing: file), "line": "\(line)"]
         let error = NSError(domain: domain, code: 1, userInfo: parameters)

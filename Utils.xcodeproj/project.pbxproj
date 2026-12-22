@@ -41,7 +41,8 @@
 		AC0673DB280722F200D9337A /* TabBarItemViewable.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC7552B32507A9C600619D75 /* TabBarItemViewable.swift */; };
 		AC0673DC280722F200D9337A /* Percent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2EB1B324142B320039FA85 /* Percent.swift */; };
 		AC0673DD280722F200D9337A /* AnyOptional.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC595FAC26BD2AAD00698959 /* AnyOptional.swift */; };
-		AC0673DE280722F200D9337A /* Environment.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9DA4832412CB5700F034EE /* Environment.swift */; };
+		ACB0D0012F00000000000001 /* Build.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACB0D0012F00000000000002 /* Build.swift */; };
+		AC0673DE280722F200D9337A /* Runtime.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9DA4832412CB5700F034EE /* Runtime.swift */; };
 		AC0673DF280722F200D9337A /* TabBarViewable.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC7552B22507A9C600619D75 /* TabBarViewable.swift */; };
 		AC0673E0280722F200D9337A /* Queue.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2EB12124141A7F0039FA85 /* Queue.swift */; };
 		AC0673E1280722F200D9337A /* Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9DA4812412CB5700F034EE /* Storage.swift */; };
@@ -151,7 +152,7 @@
 		AC9DA4B52412CBEC00F034EE /* DemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9DA47A2412CB5700F034EE /* DemoApp.swift */; };
 		AC9DA4C22412CC1E00F034EE /* PocketUtils.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AC9DA4BB2412CC1E00F034EE /* PocketUtils.framework */; };
 		AC9DA4C32412CC1E00F034EE /* PocketUtils.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = AC9DA4BB2412CC1E00F034EE /* PocketUtils.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		AC9DA53A2412CF0300F034EE /* EnvironmentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9DA4AE2412CB6000F034EE /* EnvironmentTests.swift */; };
+		AC9DA53A2412CF0300F034EE /* RuntimeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC9DA4AE2412CB6000F034EE /* RuntimeTests.swift */; };
 		ACA466B529067B8C00CD1DE2 /* Published+UserDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACA466B429067B8C00CD1DE2 /* Published+UserDefaults.swift */; };
 		ACB8C88A294C9C17004ED86B /* AnyObject+Cancellables.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACB8C889294C9C16004ED86B /* AnyObject+Cancellables.swift */; };
 		ACD5DD7A2EE02617009AA6A2 /* KeyPath+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD5DD792EE02617009AA6A2 /* KeyPath+Extensions.swift */; };
@@ -376,13 +377,14 @@
 		AC9DA47E2412CB5700F034EE /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AC9DA4812412CB5700F034EE /* Storage.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Storage.swift; sourceTree = "<group>"; };
 		AC9DA4822412CB5700F034EE /* Synchronize.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Synchronize.swift; sourceTree = "<group>"; };
-		AC9DA4832412CB5700F034EE /* Environment.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Environment.swift; sourceTree = "<group>"; };
+		ACB0D0012F00000000000002 /* Build.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Build.swift; sourceTree = "<group>"; };
+		AC9DA4832412CB5700F034EE /* Runtime.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Runtime.swift; sourceTree = "<group>"; };
 		AC9DA4842412CB5700F034EE /* ErrorTracker.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ErrorTracker.swift; sourceTree = "<group>"; };
 		AC9DA4852412CB5700F034EE /* Assertions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Assertions.swift; sourceTree = "<group>"; };
 		AC9DA4862412CB5700F034EE /* Trace.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Trace.swift; sourceTree = "<group>"; };
 		AC9DA4882412CB5700F034EE /* Core.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Core.h; sourceTree = "<group>"; };
 		AC9DA4892412CB5700F034EE /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		AC9DA4AE2412CB6000F034EE /* EnvironmentTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EnvironmentTests.swift; sourceTree = "<group>"; };
+		AC9DA4AE2412CB6000F034EE /* RuntimeTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RuntimeTests.swift; sourceTree = "<group>"; };
 		AC9DA4B12412CB6000F034EE /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AC9DA4BB2412CC1E00F034EE /* PocketUtils.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = PocketUtils.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		AC9DA5302412CECC00F034EE /* UtilsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UtilsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -583,7 +585,7 @@
 				F6826C3B24863F3B001A327E /* Wrappers */,
 				AC2EB20D24142D700039FA85 /* Extensions */,
 				AC2EB1B524142BFB0039FA85 /* Geometry */,
-				AC9DA4AE2412CB6000F034EE /* EnvironmentTests.swift */,
+				AC9DA4AE2412CB6000F034EE /* RuntimeTests.swift */,
 				AC2EB13F241422E90039FA85 /* ValueWrapperTests.swift */,
 				AC38FF872449E98A002BAD27 /* TimeTests.swift */,
 				AC2EB148241423B20039FA85 /* CacherTests.swift */,
@@ -954,7 +956,8 @@
 				AC2EB13024141CD60039FA85 /* DataStructs */,
 				ACD5DD822EE02CF5009AA6A2 /* Files */,
 				AC2EB12F24141CC80039FA85 /* Application */,
-				AC9DA4832412CB5700F034EE /* Environment.swift */,
+				ACB0D0012F00000000000002 /* Build.swift */,
+				AC9DA4832412CB5700F034EE /* Runtime.swift */,
 				AC9DA4822412CB5700F034EE /* Synchronize.swift */,
 				AC9DA4842412CB5700F034EE /* ErrorTracker.swift */,
 				AC2EB1B024142A260039FA85 /* Operators.swift */,
@@ -1379,7 +1382,8 @@
 				AC0673C5280722F200D9337A /* UICollectionView+Extensions.swift in Sources */,
 				AC0969512B347DF000B2ABF6 /* Locale+Extensions.swift in Sources */,
 				ACB8C88A294C9C17004ED86B /* AnyObject+Cancellables.swift in Sources */,
-				AC0673DE280722F200D9337A /* Environment.swift in Sources */,
+				ACB0D0012F00000000000001 /* Build.swift in Sources */,
+				AC0673DE280722F200D9337A /* Runtime.swift in Sources */,
 				AC0673D0280722F200D9337A /* CGGeometry+Extensions.swift in Sources */,
 				AC0673CC280722F200D9337A /* TimerScheduler.swift in Sources */,
 				AC0673DC280722F200D9337A /* Percent.swift in Sources */,
@@ -1471,7 +1475,7 @@
 				AC2EB1B724142C050039FA85 /* PercentTests.swift in Sources */,
 				AC2EB21A24142D700039FA85 /* CGGeometryExtensionsTests.swift in Sources */,
 				AC2EB150241423B20039FA85 /* ReusableTests.swift in Sources */,
-				AC9DA53A2412CF0300F034EE /* EnvironmentTests.swift in Sources */,
+				AC9DA53A2412CF0300F034EE /* RuntimeTests.swift in Sources */,
 				AC2EB151241423B20039FA85 /* CacherTests.swift in Sources */,
 				F6354BCE249D022F0084C408 /* ClampedWrapperTests.swift in Sources */,
 				AC6C8CDC244B10280000CD24 /* MatrixTests.swift in Sources */,
