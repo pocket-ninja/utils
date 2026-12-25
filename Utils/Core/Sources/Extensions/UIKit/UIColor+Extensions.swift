@@ -174,7 +174,7 @@ public extension UIColor {
         return image
     }
 
-    func isEqual(to color: UIColor?, withThreshold threshold: Double = .ulpOfOne) -> Bool {
+    func isEqual(to color: UIColor?, withThreshold threshold: CGFloat = 1e-6) -> Bool {
         guard let color = color else {
             return false
         }
@@ -192,9 +192,9 @@ public extension UIColor {
 
         let distance = sqrt((r1 - r2) ** 2 + (g1 - g2) ** 2 + (b1 - b2) ** 2 + (a1 - a2) ** 2)
         /* It's because of √(1^2 + 1^2 + 1^2 + 1^2) */
-        let maxPossibleDistance = 2.0
+        let maxPossibleDistance: CGFloat = 2.0
         let allowedDistance = maxPossibleDistance * threshold
-        let isEqual = Double(distance) < allowedDistance
+        let isEqual = distance <= allowedDistance
         return isEqual
     }
 
