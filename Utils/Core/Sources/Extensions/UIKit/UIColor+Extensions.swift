@@ -44,24 +44,18 @@ public extension UIColor {
         getHue(&h, saturation: &s, brightness: &b, alpha: &a)
         return (h, s, b, a)
     }
-
-    var hexString: String {
+    
+    var hex: String {
         let (r, g, b, a) = rgba
-        if a < 1.0 {
-            return String(
-                format: "%02X%02X%02X%02X",
-                Int(r * 255),
-                Int(g * 255),
-                Int(b * 255),
-                Int(a * 255)
-            )
+        let rInt = Int(round(min(max(r, 0), 1) * 255))
+        let gInt = Int(round(min(max(g, 0), 1) * 255))
+        let bInt = Int(round(min(max(b, 0), 1) * 255))
+        let aInt = Int(round(min(max(a, 0), 1) * 255))
+        
+        if aInt < 255 {
+            return String(format: "%02X%02X%02X%02X", rInt, gInt, bInt, aInt)
         } else {
-            return String(
-                format: "%02X%02X%02X",
-                Int(r * 255),
-                Int(g * 255),
-                Int(b * 255)
-            )
+            return String(format: "%02X%02X%02X", rInt, gInt, bInt)
         }
     }
 
@@ -71,21 +65,17 @@ public extension UIColor {
     }
 
     var bitmapPixel: BitmapPixel {
-        var r: CGFloat = 0
-        var g: CGFloat = 0
-        var b: CGFloat = 0
-        var a: CGFloat = 0
-        getRed(&r, green: &g, blue: &b, alpha: &a)
+        let (r, g, b, a) = rgba
         return BitmapPixel(
-            a: UInt8(a * 255),
-            r: UInt8(r * 255),
-            g: UInt8(g * 255),
-            b: UInt8(b * 255)
+            a: UInt8(round(min(max(a, 0), 1) * 255)),
+            r: UInt8(round(min(max(r, 0), 1) * 255)),
+            g: UInt8(round(min(max(g, 0), 1) * 255)),
+            b: UInt8(round(min(max(b, 0), 1) * 255))
         )
     }
     
     var swiftUI: Color {
-        Color(self)
+        Color(uiColor: self)
     }
     
     convenience init(pixel: BitmapPixel) {
@@ -122,10 +112,15 @@ public extension UIColor {
             string.remove(at: string.startIndex)
         }
 
-        let divisor: CGFloat = 255
-        var value: UInt64 = 0
-        Scanner(string: string).scanHexInt64(&value)
+        guard
+            string.allSatisfy(\.isHexDigit),
+            let value = Int(string, radix: 16)
+        else {
+            assertionWrapperFailure("incorrect hex format")
+            return nil
+        }
 
+        let divisor: CGFloat = 255
         switch string.count {
         case 6:
             self.init(
