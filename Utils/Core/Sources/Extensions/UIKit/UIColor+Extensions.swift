@@ -14,17 +14,14 @@ public extension UIColor {
         return image(size: CGSize(width: 1, height: 1))
     }
 
-    var brightness: CGFloat {
-        var r: CGFloat = 0
-        var g: CGFloat = 0
-        var b: CGFloat = 0
-        getRed(&r, green: &g, blue: &b, alpha: nil)
+    var luma: CGFloat {
+        let (r, g, b, _) = rgba
         let brightness = ((r * 299) + (g * 587) + (b * 114)) / 1000
         return brightness
     }
 
     var isLight: Bool {
-        return brightness > 0.5
+        return luma > 0.56
     }
 
     var rgba: RGBATuple {
