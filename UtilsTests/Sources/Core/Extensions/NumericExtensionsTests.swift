@@ -33,4 +33,26 @@ class MathTests: XCTestCase {
         XCTAssertEqual(inverseLerp(from: 10, to: 0, value: 8), 0.2)
         XCTAssertEqual(inverseLerp(from: 10, to: 0, value: 0), 1)
     }
+
+    func testUnitClamped() {
+        XCTAssertEqual((-0.5).unitClamped, 0)
+        XCTAssertEqual(0.3.unitClamped, 0.3)
+        XCTAssertEqual(1.5.unitClamped, 1)
+    }
+
+    func testClampedInverseLerp() {
+        XCTAssertEqual(clampedInverseLerp(from: -2, to: 2, value: 0), 0.5)
+        XCTAssertEqual(clampedInverseLerp(from: -2, to: 2, value: 6), 1)
+        XCTAssertEqual(clampedInverseLerp(from: -2, to: 2, value: -6), 0)
+
+        XCTAssertEqual(clampedInverseLerp(from: 10, to: 0, value: 8), 0.2)
+        XCTAssertEqual(clampedInverseLerp(from: 10, to: 0, value: 12), 0)
+        XCTAssertEqual(clampedInverseLerp(from: 10, to: 0, value: -1), 1)
+    }
+
+    func testClampedInverseLerpWithEmptyRange() {
+        XCTAssertEqual(clampedInverseLerp(from: 5, to: 5, value: 4), 0)
+        XCTAssertEqual(clampedInverseLerp(from: 5, to: 5, value: 5), 0)
+        XCTAssertEqual(clampedInverseLerp(from: 5, to: 5, value: 6), 0)
+    }
 }

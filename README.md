@@ -1,4 +1,4 @@
-# Utils: &nbsp; [![Tests Status](https://github.com/pocket-ninja/utils/workflows/test/badge.svg)](https://github.com/pocket-ninja/utils/actions?query=workflow:test)
+# Utils: &nbsp; [![Tests Status](https://github.com/pocket-ninja/utils/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/pocket-ninja/utils/actions/workflows/test.yml)
 
 Internal iOS utilities
 

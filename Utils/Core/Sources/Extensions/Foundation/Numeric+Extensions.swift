@@ -27,6 +27,12 @@ public extension Comparable {
     }
 }
 
+public extension Comparable where Self: FloatingPoint {
+    var unitClamped: Self {
+        clamped(from: 0, to: 1)
+    }
+}
+
 @inlinable
 public func lerp<V: BinaryFloatingPoint, T: BinaryFloatingPoint>(_ from: V, _ to: V, _ time: T) -> V {
     from + V(time) * (to - from)
@@ -45,6 +51,17 @@ public func inverseLerp<T: FloatingPoint>(_ from: T, _ to: T, _ value: T) -> T {
 @inlinable
 public func inverseLerp<T: FloatingPoint>(from: T, to: T, value: T) -> T {
     inverseLerp(from, to, value)
+}
+
+@inlinable
+public func clampedInverseLerp<T: FloatingPoint>(_ from: T, _ to: T, _ value: T) -> T {
+    guard from != to else { return 0 }
+    return inverseLerp(from, to, value).unitClamped
+}
+
+@inlinable
+public func clampedInverseLerp<T: FloatingPoint>(from: T, to: T, value: T) -> T {
+    clampedInverseLerp(from, to, value)
 }
 
 @inlinable
